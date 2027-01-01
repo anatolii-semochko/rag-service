@@ -17,7 +17,7 @@ RAG service for adding context from private documents to AI agents.
 ## Tech Stack
 
 - **Backend**: NestJS, TypeScript, PostgreSQL, pgvector, Redis, BullMQ
-- **Frontend**: React, TypeScript
+- **Frontend**: React, JavaScript
 - **AI/ML**: OpenAI API, Vector embeddings
 - **Infrastructure**: Docker Compose
 
@@ -54,14 +54,17 @@ docker-compose ps
 # Start the API
 docker-compose up backend -d
 
-# Monitor API startup
+# Monitor API startup (Ctrl+C to leave the logs)
 docker-compose logs backend -f
+
+# Start the web interface
+docker-compose up frontend -d
 ```
 
 4. **Access the services**
 - **API Health Check**: http://localhost:3001/api/health
 - **API Documentation (Swagger)**: http://localhost:3001/api
-- **Frontend**: http://localhost:3000 (when implemented)
+- **Frontend**: http://localhost:3000
 
 ### API Endpoints
 
